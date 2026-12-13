@@ -1,0 +1,7 @@
+funds=250000.0
+rep=0.0
+science=4.0
+done=
+tech=
+exp=orbit:earth,surface:earth
+sample=earth

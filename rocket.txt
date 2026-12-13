@@ -1,0 +1,8 @@
+chute
+pod
+heatshield
+decoupler
+tank_l
+tank_l
+fins
+engine_l
